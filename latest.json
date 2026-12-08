@@ -1,8 +1,8 @@
 {
-  "version": "v124",
-  "url": "https://cdn.jsdelivr.net/gh/yuyangblue/whalepet-releases@main/whalepet-v124.zip",
-  "sha256": "6d833fecbc785897102dd9987678a72256b89d142ca9006f4a2cd95e6e04300a",
-  "size": 17507352,
-  "notes": "说话不再截断；更新面板加一键更新",
-  "released": "2026-12-07"
+  "notes": "8 项体验与工程优化：闲聊流式、长气泡不挡脸、前台感知、旧话编年史、搜索兜底、每日查新版、按日备份、一键回归",
+  "sha256": "a4c7c49943c92683f72e2dc23a312b47d35f7f5ba9b1e002093bf156587cfb7f",
+  "version": "v125",
+  "url": "https://cdn.jsdelivr.net/gh/yuyangblue/whalepet-releases@main/whalepet-v125.zip",
+  "size": 16909354,
+  "released": "2026-12-08"
 }
