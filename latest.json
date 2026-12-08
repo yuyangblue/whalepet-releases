@@ -1,8 +1,8 @@
 {
-  "notes": "8 项体验与工程优化：闲聊流式、长气泡不挡脸、前台感知、旧话编年史、搜索兜底、每日查新版、按日备份、一键回归",
-  "sha256": "a4c7c49943c92683f72e2dc23a312b47d35f7f5ba9b1e002093bf156587cfb7f",
-  "version": "v125",
-  "url": "https://cdn.jsdelivr.net/gh/yuyangblue/whalepet-releases@main/whalepet-v125.zip",
-  "size": 16909354,
-  "released": "2026-12-08"
+  "sha256": "e9056933d54bbec82bb93fb3237ac4ffe6965e381311907f8f113d30146199e9",
+  "url": "https://cdn.jsdelivr.net/gh/yuyangblue/whalepet-releases@main/whalepet-v126.zip",
+  "size": 16911032,
+  "version": "v126",
+  "released": "2026-12-08",
+  "notes": "纯函数层+34 组 Node 单测；单字召回修复；长气泡点一下放大"
 }
